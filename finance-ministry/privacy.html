@@ -11,7 +11,7 @@
 </style>
 </head>
 <body><main>
-<p class="meta">Finance Ministry · Updated 10 November 2026</p>
+<p class="meta">Finance Ministry · Updated 15 November 2026</p>
 <h1>Privacy policy</h1>
 <p>Finance Ministry is an independent personal expense tracker maintained by hk121902-stack. It is not a government service or bank. The app processes supported financial SMS on your Android device to create a local transaction ledger. There is no sign-up or app backend.</p>
 <h2>SMS access and other permissions</h2>
@@ -19,6 +19,7 @@
 <p>Optional history import uses READ_SMS after a separate disclosure. The app queries the last three calendar months of your inbox and filters messages on your device. A preview holds normalized financial fields in memory until confirmation, cancellation or leaving Settings. Confirmation saves financial fields and import-batch metadata, never raw messages or senders. Import does not change your SMS or send individual import notifications. Undo removes untouched imported records and preserves your edits.</p>
 <p>Optional View original SMS in payment details also uses READ_SMS, after a separate explanation and your tap. Android grants broad inbox access; this lookup queries the transaction's original received or sent timestamp and displays only a unique device-keyed fingerprint match. The sender and message remain in temporary, unsaved screen memory and clear when you close the view, leave the app, change the selected record or erase data. They are never copied into the ledger, logs, backups or exports. The view uses Android's secure-window flag to restrict screenshots. Viewing does not change your SMS, enable capture or start an import. Deleted, ambiguous, unmatched or foreign-restored messages can be unavailable. Manual transactions do not offer this action.</p>
 <p>Notification permission is separate. Disabling notifications does not disable otherwise authorized capture. Manual entry works without SMS or notification permissions. You can pause capture in Settings.</p>
+<p>From alpha.32, optional SCHEDULE_EXACT_ALARM access (Android’s Alarms &amp; reminders setting) lets daily summary and review reminders arrive near your chosen time. Without access, these reminders use approximate timing and Android may delay delivery. This access does not read financial data or send anything from your device. Revoking access removes exact alarms; reopening the app restores approximate reminders.</p>
 <h2>Information stored on your device</h2>
 <p>The encrypted ledger stores amounts, currency, direction, status, categories, purposes, dates, masked account hints, supported parsed recipient labels, source mappings, descriptions, correction history, parser metadata and local repayment/refund links. Device-keyed fingerprints detect repeat delivery and matching transaction references. Raw SMS bodies, sender strings and raw reference numbers are not stored or uploaded.</p>
 <p>Some reviewed alerts have minimized format evidence in the encrypted ledger. Device-keyed hashes let an optional saved decision match the exact sender and supported message structure. The app keeps a masked account hint and normalized extraction fields. Each new message supplies its own amount, and payments recorded using a choice keep a short attribution. Turning off or deleting a choice leaves saved payments in place.</p>
